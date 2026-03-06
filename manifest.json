@@ -1,0 +1,16 @@
+{
+  "manifest_version": 3,
+  "name": "Tatkal Auto Fill",
+  "version": "1.0",
+  "description": "Auto fill IRCTC passenger details for Tatkal booking",
+  "permissions": ["activeTab", "storage", "scripting"],
+  "action": {
+    "default_popup": "popup.html"
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://www.irctc.co.in/*"],
+      "js": ["content.js"]
+    }
+  ]
+}
